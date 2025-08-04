@@ -1,3 +1,4 @@
+
 # ALX Listing App - Milestone 2
 
 A responsive property listing application built with Next.js, TypeScript, and Tailwind CSS.
